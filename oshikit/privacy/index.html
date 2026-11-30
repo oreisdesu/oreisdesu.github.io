@@ -1,13 +1,366 @@
-
 <!DOCTYPE html>
 <html lang="ja">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Oshikit プライバシーポリシー</title>
-</head>
-<body>
-  <h1>Oshikit プライバシーポリシー</h1>
-  <p>現在、公開準備中です。</p>
-</body>
+  <head></head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Oshikit（推しキット）プライバシーポリシー</title>
+    <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --surface: #faf8f9;
+      --text: #1f2328;
+      --muted: #5c6370;
+      --border: #ece8ea;
+      --accent: #d8336f;
+      --accent-soft: #fdeef4;
+      --link: #b8285d;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+      line-break: strict;
+    }
+    .page { max-width: 720px; margin: 0 auto; padding: 40px 16px 72px; }
+    .page-header { margin-bottom: 28px; }
+    .page-header::before {
+      content: "";
+      display: block;
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--accent);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 1.5rem; line-height: 1.45; letter-spacing: 0.02em; margin: 0 0 20px; font-weight: 700; }
+    .dates {
+      margin: 0;
+      padding: 12px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+      line-height: 1.8;
+    }
+    .toc { margin: 0 0 8px; padding: 14px 16px; border: 1px solid var(--border); border-radius: 12px; }
+    .toc ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px 20px; }
+    .toc a { display: block; padding: 4px 0; color: var(--text); text-decoration: none; font-size: 0.92rem; }
+    .toc a:hover, .toc a:focus-visible { color: var(--link); text-decoration: underline; }
+    .toc-num { color: var(--accent); font-weight: 600; }
+    .article { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); scroll-margin-top: 16px; }
+    h2 { font-size: 1.15rem; line-height: 1.5; margin: 0 0 14px; font-weight: 700; }
+    .article-num {
+      display: inline-block;
+      padding: 1px 10px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.9em;
+    }
+    p { margin: 0 0 14px; }
+    ol, ul { margin: 0 0 14px; padding-left: 1.7em; }
+    li { margin: 0 0 12px; padding-left: 0.2em; }
+    li > p:last-child, li > ul:last-child { margin-bottom: 0; }
+    li > ul { margin-top: 8px; }
+    ul > li { margin-bottom: 6px; }
+    ol > li::marker { color: var(--accent); font-weight: 700; }
+    ul > li::marker { color: var(--accent); }
+    strong { font-weight: 700; }
+    a { color: var(--link); text-underline-offset: 2px; }
+    @media (min-width: 640px) {
+      .toc ol { grid-template-columns: 1fr 1fr; }
+    }
+    @media (min-width: 768px) {
+      body { font-size: 17px; }
+      .page { padding: 64px 32px 96px; }
+      h1 { font-size: 1.85rem; }
+      .article { margin-top: 48px; padding-top: 32px; }
+    }
+    @media print {
+      .toc { display: none; }
+      .page { padding: 0; max-width: none; }
+      a { color: inherit; }
+    }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1>Oshikit（推しキット）プライバシーポリシー</h1>
+        <p class="dates">制定日：2026年11月30日<br>
+最終更新日：2026年11月30日<br>
+適用開始日：2026年11月30日</p>
+      </header>
+
+      <nav class="toc" aria-label="目次">
+        <ol>
+          <li><a href="#article-1"><span class="toc-num">第1条</span>　はじめに</a></li>
+          <li><a href="#article-2"><span class="toc-num">第2条</span>　本アプリで扱う情報</a></li>
+          <li><a href="#article-3"><span class="toc-num">第3条</span>　情報の利用目的</a></li>
+          <li><a href="#article-4"><span class="toc-num">第4条</span>　データの保存場所</a></li>
+          <li><a href="#article-5"><span class="toc-num">第5条</span>　外部への送信と第三者のサービス</a></li>
+          <li><a href="#article-6"><span class="toc-num">第6条</span>　写真へのアクセス</a></li>
+          <li><a href="#article-7"><span class="toc-num">第7条</span>　同行者の情報</a></li>
+          <li><a href="#article-8"><span class="toc-num">第8条</span>　バックアップ</a></li>
+          <li><a href="#article-9"><span class="toc-num">第9条</span>　共有用の表示</a></li>
+          <li><a href="#article-10"><span class="toc-num">第10条</span>　情報の編集と削除</a></li>
+          <li><a href="#article-11"><span class="toc-num">第11条</span>　安全管理</a></li>
+          <li><a href="#article-12"><span class="toc-num">第12条</span>　本ポリシーの変更</a></li>
+          <li><a href="#article-13"><span class="toc-num">第13条</span>　お問い合わせ</a></li>
+        </ol>
+      </nav>
+
+      <section class="article" id="article-1" aria-labelledby="article-1-title">
+        <h2 id="article-1-title"><span class="article-num">第1条</span>　<span class="article-title">はじめに</span></h2>
+        <p>Oshikit（推しキット。以下「本アプリ」といいます。）は、俺is（オレイズ）が開発・運営する、推し活に関する予定・グッズ・支出・思い出などを利用者ご自身が記録・整理するためのアプリです。</p>
+        <p>本ポリシーでは、本アプリが扱う情報、その保存場所、利用者が情報を共有・バックアップするときの注意点などを説明します。</p>
+        <p>本ポリシーは、App StoreおよびGoogle Playなどを通じて配布するiOS版・Android版の本アプリを対象とします。</p>
+        <p>iOS版とAndroid版で取扱いが異なる事項については、本文中で区別して説明します。</p>
+      </section>
+
+      <section class="article" id="article-2" aria-labelledby="article-2-title">
+        <h2 id="article-2-title"><span class="article-num">第2条</span>　<span class="article-title">本アプリで扱う情報</span></h2>
+        <p>本アプリで扱うのは、主に利用者ご自身が入力または選択した、次の情報です。</p>
+        <ol>
+          <li value="1"><strong>推し・グループの情報</strong><br>
+名前、所属グループ、推し始めた日、メンバーカラー、メモ、グループのメンバー名簿など</li>
+          <li value="2"><strong>イベントの情報</strong><br>
+イベント名、開催日、会場、種類、メモ、セットリスト、一緒に参加した同行者など</li>
+          <li value="3"><strong>グッズ・生写真の情報</strong><br>
+名前、購入日、価格、数量、カテゴリー、シリーズ、メモ、生写真のシリーズ表や所持枚数など</li>
+          <li value="4"><strong>支出・予算の情報</strong><br>
+日付、金額、カテゴリー、メモ、関連する推し・グループ・イベント、月間予算など</li>
+          <li value="5"><strong>特典会メモ</strong><br>
+吹き出し形式で記録した会話の内容、自由メモ（以前の形式で記録した振り返りなどを含みます。）</li>
+          <li value="6"><strong>同行者の情報</strong><br>
+名前（ニックネームを含みます。）、メモ、利用者が任意で登録する詳細項目など。詳しくは第7条で説明します。</li>
+          <li value="7"><strong>推しの画像</strong><br>
+利用者が端末の写真から選んだ画像。詳しくは第6条で説明します。</li>
+          <li value="8"><strong>利用者が追加したカテゴリー名</strong><br>
+支出やグッズの分類のために作成したカテゴリーなど</li>
+          <li value="9"><strong>アプリの動作に必要な記録</strong><br>
+最後にバックアップファイルを作成した日時、復元や保存データの保護のための記録など</li>
+        </ol>
+        <p>本アプリには、現在、会員登録やログインの機能はありません。</p>
+        <p>また、本アプリのプログラムには、利用者の端末情報や利用状況を独自に収集する処理はありません。ただし、開発基盤、OS、アプリストアなどの動作に伴う情報の取扱いについては、第5条で説明します。</p>
+      </section>
+
+      <section class="article" id="article-3" aria-labelledby="article-3-title">
+        <h2 id="article-3-title"><span class="article-num">第3条</span>　<span class="article-title">情報の利用目的</span></h2>
+        <p>本アプリは、第2条に記載した情報を、次の目的で利用します。</p>
+        <ol>
+          <li value="1">利用者が登録した記録を保存し、一覧画面や詳細画面に表示するため</li>
+          <li value="2">支出の合計や月別の集計、検索・絞り込み、イベントや推しとの関連付けを行うため</li>
+          <li value="3">利用者がバックアップファイルを作成し、そのファイルから記録を復元できるようにするため</li>
+          <li value="4">利用者がスクリーンショットなどで共有しやすい形式の表示を作成するため</li>
+        </ol>
+        <p>本アプリには、これらの情報を広告配信や利用状況の分析に使用する機能はありません。</p>
+        <p>なお、第5条3項のとおり、AppleやGoogleを通じてクラッシュ情報や利用状況に関する統計などが開発者に提供された場合は、不具合の調査やアプリの改善のために利用します。</p>
+      </section>
+
+      <section class="article" id="article-4" aria-labelledby="article-4-title">
+        <h2 id="article-4-title"><span class="article-num">第4条</span>　<span class="article-title">データの保存場所</span></h2>
+        <ol>
+          <li value="1"><strong>iOS版・Android版</strong><br>
+利用者が入力した情報は、お使いの端末内にある本アプリ用の保存領域に保存されます。</li>
+          <li value="2"><strong>クラウド同期について</strong><br>
+現在、本アプリにはログイン機能やクラウド同期機能がありません。また、入力された情報を開発者のサーバーに保存する処理もありません。機種変更などでデータを引き継ぐ場合は、第8条のバックアップ機能を利用してください。</li>
+          <li value="3">
+            <p><strong>データが失われる場合</strong><br>
+iOS版・Android版では、本アプリを端末から削除すると、OSの通常の動作として、本アプリ専用の保存領域にあるデータも削除されます。ただし、iPhoneの「Appを取り除く」機能を使用した場合は、アプリのデータが端末内に保持されます。</p>
+            <p>開発者は利用者の記録をサーバーに保管していないため、失われた情報を開発者側で復元することはできません。</p>
+          </li>
+          <li value="4">
+            <p><strong>端末のバックアップについて</strong></p>
+            <ul>
+              <li><strong>iOS版</strong>：本アプリの保存データは、iCloudバックアップやパソコンへのバックアップなど、端末のバックアップに含まれる場合があります。そのため、本アプリを削除する前に作成された端末のバックアップから端末を復元した場合や、機種変更をした場合などに、記録が戻ることがあります。</li>
+              <li><strong>Android版</strong>：本アプリは、Androidの自動バックアップ（Googleアカウントへのバックアップ）の対象外となるよう設定しています。ただし、端末やOSのバージョンによっては、機種変更の際の端末間のデータ移行などによって、記録が新しい端末に移される場合があります。</li>
+            </ul>
+            <p>端末のバックアップやデータ移行の扱いは、Apple・Googleなど各社のサービスの設定と規約に従います。本アプリから、端末のバックアップに含まれる記録を削除することはできません。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-5" aria-labelledby="article-5-title">
+        <h2 id="article-5-title"><span class="article-num">第5条</span>　<span class="article-title">外部への送信と第三者のサービス</span></h2>
+        <ol>
+          <li value="1">本アプリのプログラムには、利用者が入力した情報を、本アプリ独自の処理によって外部サーバーへ送信する機能はありません。</li>
+          <li value="2">現在、本アプリには、利用状況の分析、広告の表示、外部アカウントによるログインの機能はありません。</li>
+          <li value="3">
+            <p>本アプリは、Expoをはじめとする開発基盤や各種ライブラリを利用して開発されています。本アプリには、アプリの更新データを配信サーバーから自動で取得する仕組み（OTAアップデート）、プッシュ通知、独自のクラッシュレポート送信、利用状況の分析、広告の機能を組み込んでいません。また、利用者が入力した情報を開発者のサーバーに送信する独自の処理も実装していません。</p>
+            <p>ただし、OS、App Store・Google Playなどのアプリストアや配布サービスは、それぞれの仕組みによって通信を行う場合があります。また、クラッシュ情報や利用状況に関する統計などが、AppleやGoogleを通じて開発者に提供される場合があります。これらの情報は、各提供者のプライバシーポリシーや規約に従って取り扱われます。</p>
+          </li>
+          <li value="4">利用者自身の操作によって書き出し・共有された情報（バックアップファイル、スクリーンショット、コピーした文字など）は、保存先や共有先のサービスの規約などに従って取り扱われます。本アプリは、共有後の情報の利用や管理に関与できません。</li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-6" aria-labelledby="article-6-title">
+        <h2 id="article-6-title"><span class="article-num">第6条</span>　<span class="article-title">写真へのアクセス</span></h2>
+        <ol>
+          <li value="1">本アプリが写真へのアクセス機能を利用するのは、推しのプロフィール画像を選択する場合です。iOS版・Android版では、端末の設定やOSの仕様に応じて、写真へのアクセス許可を求める画面が表示されることがあります。</li>
+          <li value="2">本アプリの処理で使用するのは、利用者が選択した画像1枚です。現在、本アプリはカメラによる撮影には対応していません。</li>
+          <li value="3">選択した画像は、中央を正方形に切り抜き、256×256ピクセルに縮小したうえで、JPEG形式の新しい画像として作り直します。プロフィール画像として本アプリの保存領域に保存するのは、この加工後の画像だけです。加工後の画像には、元の写真に含まれる位置情報（GPS）・撮影日時などの付加情報（EXIFなど）は引き継がれません。</li>
+          <li value="4">保存された推しの画像は、通常のバックアップファイルに含まれます。また、特典会メモの共有用画面にも表示されます。詳しくは第9条で説明します。</li>
+          <li value="5">写真へのアクセス許可は、端末の設定から変更できます。</li>
+        </ol>
+        <p>なお、画像を選択・加工する際に、本アプリの一時保存用の領域に作業用のファイルが作られる場合があり、このファイルには元の写真の付加情報が残っている可能性があります。作業用のファイルは、本アプリの保存データやバックアップファイルには含まれず、本アプリが外部に送信することもありません。本アプリはこのファイルを自動では削除しませんが、端末の状況に応じてOSによって削除される場合があります。</p>
+      </section>
+
+      <section class="article" id="article-7" aria-labelledby="article-7-title">
+        <h2 id="article-7-title"><span class="article-num">第7条</span>　<span class="article-title">同行者の情報</span></h2>
+        <ol>
+          <li value="1">本アプリでは、イベントなどに一緒に参加する同行者の名前やメモを登録できます。また、「項目名」と「内容」を組み合わせた詳細項目として、住所・電話番号・チケットサービスの会員IDなどを任意で登録できます。これらには利用者ご本人以外の方の個人情報が含まれる場合があります。登録や取扱いには十分注意してください。</li>
+          <li value="2">同行者の名前・メモ・詳細項目は、ほかの記録と同様に、端末内に保存されます。本アプリ独自の暗号化は行っていません。</li>
+          <li value="3"><strong>通常のバックアップファイルに含まれる同行者情報は、IDと名前だけです。</strong> 同行者のメモや詳細項目は含まれません。ただし、復元前のデータのファイルや救出用ファイルについては、取扱いが異なる場合があります。詳しくは第8条で説明します。</li>
+          <li value="4">イベントのまとめの共有用画面では、利用者が「同行者名を表示する」をオンにした場合に限り、同行者の名前が表示されます。この設定は、共有用画面を開くたびにオフに戻ります。同行者のメモや詳細項目が共有用画面に表示されることはありません。</li>
+          <li value="5">パスワード、認証コード、クレジットカード情報などの重要な秘密情報は、同行者の詳細項目に登録しないでください。</li>
+          <li value="6">詳細項目の内容は、コピーボタンで端末のクリップボードにコピーできます。コピーした内容は、本アプリによって自動的には削除されません。クリップボードの内容は、端末やOSの機能によっては、ほかのアプリからも読み取られる場合があります。</li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-8" aria-labelledby="article-8-title">
+        <h2 id="article-8-title"><span class="article-num">第8条</span>　<span class="article-title">バックアップ</span></h2>
+        <ol>
+          <li value="1">
+            <p><strong>通常のバックアップファイルの作成</strong><br>
+通常のバックアップファイルは、利用者が操作した場合に作成されます。本アプリが通常のバックアップファイルを自動作成して外部に送信する機能はありません。</p>
+            <p>保存先は、端末の共有画面から利用者自身が選択します。</p>
+          </li>
+          <li value="2"><strong>暗号化について</strong><br>
+バックアップファイルや救出用ファイルなどには、本アプリ独自の暗号化を行っていません。ファイルを入手した第三者が、テキストエディタなどを用いて内容を閲覧できる可能性があります。</li>
+          <li value="3">
+            <p><strong>通常のバックアップファイルに含まれる情報</strong><br>
+現在のバックアップ形式（V9）では、次の11区分が対象です。</p>
+            <ul>
+              <li>推し・グループの情報</li>
+              <li>グッズの情報</li>
+              <li>イベントの情報（セットリストなどを含みます。）</li>
+              <li>特典会メモ（会話や自由メモを含みます。）</li>
+              <li>支出の情報</li>
+              <li>推しの画像</li>
+              <li>生写真のシリーズごとの全種類数</li>
+              <li>同行者のIDと名前</li>
+              <li>生写真のシリーズ表</li>
+              <li>グループのメンバー名簿</li>
+              <li>利用者が追加した支出カテゴリー・グッズカテゴリー</li>
+            </ul>
+          </li>
+          <li value="4">
+            <p><strong>通常のバックアップファイルに含まれない情報</strong><br>
+次の情報は、通常のバックアップファイルには含まれません。</p>
+            <ul>
+              <li>月間予算</li>
+              <li>同行者のメモ</li>
+              <li>同行者の詳細項目（住所・電話番号など）</li>
+              <li>最後にバックアップファイルを作成した日時</li>
+            </ul>
+            <p>月間予算や同行者の詳細項目は、通常のバックアップの復元によって置き換えられません。</p>
+            <p><strong>同行者のメモは、復元後もIDと名前が一致する同行者についてのみ引き継がれます。一致しない場合、そのメモは引き継がれず、失われることがあります。</strong></p>
+          </li>
+          <li value="5">
+            <p><strong>復元前のデータと救出用ファイル</strong><br>
+本アプリには、通常のバックアップとは別に、保存データを保護するための仕組みがあります。</p>
+            <ul>
+              <li>復元前のデータ：バックアップを復元する直前に、それまでのデータを端末内に自動退避します。「復元前のデータに戻す」機能で利用します。利用者がファイルとして書き出す場合には、通常のバックアップ対象に加えて同行者のメモが含まれる場合があります。</li>
+              <li>救出用ファイル：保存データが正常に読み込めなくなった場合などに、利用者の操作によって保存されている情報を書き出すものです。同行者のメモや、データ保護のために退避された情報が含まれる場合があります。退避情報には、同行者の詳細項目や月間予算などが含まれる場合もあります。</li>
+            </ul>
+            <p>これらのファイルに含まれる情報は、ファイルの種類や保存データの状態によって異なります。</p>
+          </li>
+          <li value="6"><strong>復元時の動作</strong><br>
+通常のバックアップから復元すると、バックアップ対象のデータはファイルの内容に置き換わります。既存データへ単純に追加されるものではありません。復元前には元のデータを自動退避し、復元処理の途中で失敗した場合には元の状態へ戻す仕組みがあります。</li>
+          <li value="7"><strong>ファイルの保管</strong><br>
+書き出したファイルには個人情報や活動記録が含まれるため、利用者ご本人だけがアクセスできる場所に保存してください。第三者への誤送信や、共有フォルダへの意図しないアップロードに注意してください。</li>
+          <li value="8"><strong>ファイルの削除</strong><br>
+書き出したファイルは、利用者自身が保存先で管理・削除してください。本アプリの削除によって、別の保存先に書き出したファイルが自動的に削除されることはありません。</li>
+          <li value="9">
+            <p><strong>一時ファイル</strong><br>
+iOS版・Android版では、ファイルを書き出す際に、本アプリの一時保存用の領域にファイルを作成してから共有画面を開きます。このファイルには書き出す内容がすべて含まれ、暗号化されていません。</p>
+            <p>本アプリは、次にファイルを書き出すときに、以前の書き出しで本アプリが作成した所定のファイル名（通常のバックアップファイル、復元前のデータのファイル、救出用ファイルの名前）に該当し、作成または更新から24時間以上が経過したファイルを削除する処理を行います。ただし、端末の状態などによって削除できない場合があります。一時保存用の領域にあるその他のファイルは、この削除の対象としません。共有画面を閉じた時点や、24時間が経過した時点で自動的に削除されるものではありません。そのため、最後に書き出したファイルは、次にファイルを書き出すときまで、またはOSによって削除されるまで、一時保存用の領域に残る場合があります。</p>
+            <p>また、復元のために選択したファイルについて一時保存用の領域に作られたコピーは、読み込み後に削除する処理を行います。ただし、端末の状態などによって削除できない場合があります。</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-9" aria-labelledby="article-9-title">
+        <h2 id="article-9-title"><span class="article-num">第9条</span>　<span class="article-title">共有用の表示</span></h2>
+        <ol>
+          <li value="1">
+            <p>本アプリには、利用者がSNSなどで共有しやすいように、記録を整理して表示する画面があります。</p>
+            <p>共有用の枠に表示される情報は、次のとおりです。</p>
+            <ul>
+              <li><strong>イベントのまとめ</strong>：イベント名、開催日、会場、支出合計、カテゴリー別の支出内訳。同行者名は、利用者が表示を選んだ場合に限り表示されます。</li>
+              <li><strong>セットリスト</strong>：イベント名、開催日、会場、曲名など</li>
+              <li><strong>特典会メモ</strong>：会話の吹き出し、推しの名前、設定されている場合は推しの画像。日付とイベント名は、どのメモかを確認するため、共有用の枠の外側に表示されます。自由メモは表示されません。</li>
+            </ul>
+          </li>
+          <li value="2">
+            <p>これらの画面は、スクリーンショットなどで共有しやすいように表示を整える機能です。現在、本アプリには共有用の画像ファイルを自動生成したり、SNSに直接投稿したりする機能はありません。</p>
+            <p>共有する場合には、利用者自身でスクリーンショットを撮影してください。共有用の枠の外にある情報が写り込まないよう、必要に応じて画像を切り取ってください。</p>
+          </li>
+          <li value="3">共有前には、金額、会場、同行者名、会話の内容、推しの画像など、表示された情報を公開してよいか確認してください。同行者の名前を公開する場合は、その方の了承を得ることをおすすめします。</li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-10" aria-labelledby="article-10-title">
+        <h2 id="article-10-title"><span class="article-num">第10条</span>　<span class="article-title">情報の編集と削除</span></h2>
+        <ol>
+          <li value="1">推し・イベント・グッズ・支出・特典会メモ・同行者などの記録は、それぞれの画面から編集したり、1件ずつ削除したりできます。</li>
+          <li value="2">
+            <p><strong>保存処理や削除処理に失敗した場合などは、削除したつもりの情報の一部が端末内に残る可能性があります。</strong></p>
+            <p>例えば、同行者を削除する際に詳細項目を削除できなかった場合には、その詳細情報が端末内に残ることがあります。このような削除処理の失敗が画面で通知される場合もありますが、状況によっては通知されずに情報が残る場合もあります。</p>
+            <p>また、持ち主を確認できない詳細項目や、復元後に同行者のIDと名前が一致しなくなった詳細項目などは、どの同行者の画面にも表示されないまま端末内に残ることがあります。</p>
+            <p>このような詳細項目がある場合は、同行者の一覧画面に「表示できない詳細情報」として件数が表示され、1件ずつ確認して削除できます。この画面には、保存したときの名前、項目名、表示できない理由だけが表示され、住所や電話番号などの内容は表示されません。本アプリがこれらを自動で削除することはありません。</p>
+          </li>
+          <li value="3">現在、本アプリにはすべてのデータをまとめて削除する機能がありません。すべての保存データを削除したい場合は、本アプリを端末から削除してください。第4条3項のとおり、通常は本アプリ専用の保存領域にあるデータも削除されますが、iPhoneの「Appを取り除く」機能を使用した場合は、保存データは削除されません。また、第4条4項のとおり、端末のバックアップに記録が含まれている場合があります。</li>
+          <li value="4">利用者が別の場所に書き出したバックアップファイルなどや、端末のバックアップに含まれる記録は、上記の操作によって削除されません。それぞれの保存先やサービスで、別途削除してください。</li>
+          <li value="5">本アプリの情報は開発者のサーバーに保存されないため、開発者が利用者の保存データを確認したり、削除したりすることはできません。</li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-11" aria-labelledby="article-11-title">
+        <h2 id="article-11-title"><span class="article-num">第11条</span>　<span class="article-title">安全管理</span></h2>
+        <ol>
+          <li value="1">
+            <p>本アプリには、保存処理の失敗やデータの読み込みエラーなどによる情報の消失を防ぐため、次の仕組みがあります。</p>
+            <ul>
+              <li>正しく読み込めないデータがある場合に、上書き保存を停止する仕組み</li>
+              <li>バックアップから復元する前に、元のデータを自動退避する仕組み</li>
+              <li>正常に読み込めないデータを、救出用ファイルとして書き出す仕組み</li>
+            </ul>
+            <p>ただし、これらの仕組みによって、すべての場合にデータの復旧が保証されるわけではありません。</p>
+          </li>
+          <li value="2">保存データは端末内に保存されます。保存データや書き出したファイルには、本アプリ独自の暗号化を行っていません。同行者の詳細項目についても同様です。</li>
+          <li value="3">情報の安全な管理のため、端末に画面ロックを設定すること、他人と端末を共用しないことなどをおすすめします。</li>
+        </ol>
+      </section>
+
+      <section class="article" id="article-12" aria-labelledby="article-12-title">
+        <h2 id="article-12-title"><span class="article-num">第12条</span>　<span class="article-title">本ポリシーの変更</span></h2>
+        <p>本アプリの機能や情報の取扱いが変更された場合などには、本ポリシーを改定することがあります。</p>
+        <p>本ポリシーを改定した場合は、<a href="https://oreisdesu.github.io/oshikit/privacy/">https://oreisdesu.github.io/oshikit/privacy/</a> に掲載している本ポリシーを更新し、最終更新日を明示します。改定後の本ポリシーの適用開始日も、同じページに掲載します。</p>
+        <p>重要な改定を行う場合は、必要に応じて、App StoreやGoogle Playのアプリの更新情報などでもお知らせします。</p>
+        <p>法令上、改定について別途の通知や利用者の同意の取得が必要な場合は、その要件に従って対応します。</p>
+      </section>
+
+      <section class="article" id="article-13" aria-labelledby="article-13-title">
+        <h2 id="article-13-title"><span class="article-num">第13条</span>　<span class="article-title">お問い合わせ</span></h2>
+        <p>本ポリシーや、本アプリでの情報の取扱いについてのお問い合わせは、次の連絡先までお願いします。</p>
+        <ul>
+          <li><strong>開発者・運営者：俺is（オレイズ）</strong></li>
+          <li><strong>お問い合わせ先：<a href="mailto:oreisdesu@gmail.com">oreisdesu@gmail.com</a></strong></li>
+        </ul>
+        <p>お問い合わせの際にお知らせいただいたメールアドレス、お名前、お問い合わせ内容などの情報は、お問い合わせへの回答および対応のために利用します。お問い合わせ窓口にはGoogleのGmailを使用しており、これらの情報は同サービスを通じて処理・保存されます。情報の取扱いには、Googleのプライバシーポリシー等が適用されます。法令に基づく場合などを除き、お問い合わせへの対応以外の目的で第三者に提供することはありません。</p>
+        <p>本アプリに記録された情報は利用者の端末内に保存されるため、開発者が利用者の個別の記録内容を確認することはできません。ただし、利用者がお問い合わせなどで記録の内容を自ら提供した場合は、その内容を確認することがあります。</p>
+      </section>
+    </main>
+  </body>
 </html>
