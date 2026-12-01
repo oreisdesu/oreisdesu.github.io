@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light">
+    <title>Oshikit（推しキット）サポート</title>
+    <style>
+    :root {
+      color-scheme: light;
+      --bg: #ffffff;
+      --surface: #faf8f9;
+      --text: #1f2328;
+      --muted: #5c6370;
+      --border: #ece8ea;
+      --accent: #d8336f;
+      --accent-soft: #fdeef4;
+      --link: #b8285d;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", "Yu Gothic UI", "Yu Gothic", Meiryo, sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      overflow-wrap: anywhere;
+      line-break: strict;
+    }
+    .page { max-width: 720px; margin: 0 auto; padding: 40px 16px 72px; }
+    .page-header { margin-bottom: 28px; }
+    .page-header::before {
+      content: "";
+      display: block;
+      width: 40px;
+      height: 4px;
+      border-radius: 2px;
+      background: var(--accent);
+      margin-bottom: 18px;
+    }
+    h1 { font-size: 1.5rem; line-height: 1.45; letter-spacing: 0.02em; margin: 0 0 16px; font-weight: 700; }
+    .lead { margin: 0; }
+    .contact {
+      margin: 0;
+      padding: 14px 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .contact-label { display: block; color: var(--muted); font-size: 0.9rem; }
+    .contact-mail { font-size: 1.05rem; font-weight: 700; }
+    .section { margin-top: 40px; padding-top: 28px; border-top: 1px solid var(--border); }
+    h2 { font-size: 1.15rem; line-height: 1.5; margin: 0 0 14px; font-weight: 700; }
+    .faq { margin: 0 0 24px; }
+    .faq:last-child { margin-bottom: 0; }
+    h3 { font-size: 1rem; line-height: 1.6; margin: 0 0 8px; font-weight: 700; display: flex; gap: 8px; }
+    .q {
+      flex: none;
+      display: inline-block;
+      padding: 0 9px;
+      border-radius: 999px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.9em;
+      line-height: 1.7;
+    }
+    p { margin: 0 0 14px; }
+    ul { margin: 0 0 14px; padding-left: 1.7em; }
+    li { margin: 0 0 6px; padding-left: 0.2em; }
+    ul > li::marker { color: var(--accent); }
+    .note { color: var(--muted); font-size: 0.92rem; }
+    strong { font-weight: 700; }
+    a { color: var(--link); text-underline-offset: 2px; }
+    @media (min-width: 768px) {
+      body { font-size: 17px; }
+      .page { padding: 64px 32px 96px; }
+      h1 { font-size: 1.85rem; }
+      .section { margin-top: 48px; padding-top: 32px; }
+    }
+    @media print {
+      .page { padding: 0; max-width: none; }
+      a { color: inherit; }
+    }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <h1>Oshikit（推しキット）サポート</h1>
+        <p class="lead">Oshikit（推しキット）は、推し活に関する予定・グッズ・支出・特典会の思い出などを、ご自身で記録・整理するためのアプリです。記録はお使いの端末の中に保存されます。</p>
+      </header>
+
+      <section class="section" aria-labelledby="contact-title">
+        <h2 id="contact-title">お問い合わせ</h2>
+        <p>不具合のご報告やご質問は、次のメールアドレスまでお送りください。</p>
+        <p class="contact">
+          <span class="contact-label">お問い合わせ先（開発者・運営者：俺is（オレイズ））</span>
+          <a class="contact-mail" href="mailto:oreisdesu@gmail.com">oreisdesu@gmail.com</a>
+        </p>
+        <p class="note">不具合のご報告の際は、お使いの端末（iPhone・Androidの機種）、OSのバージョン、起きた操作の内容をお知らせいただけると、調査がスムーズです。</p>
+        <p class="note">記録は端末の中に保存されており、開発者は利用者の記録を確認できません。そのため、記録の内容に関するお問い合わせには、お答えできない場合があります。</p>
+      </section>
+
+      <section class="section" aria-labelledby="faq-title">
+        <h2 id="faq-title">よくある質問</h2>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>アカウント登録やログインは必要ですか？</span></h3>
+          <p>必要ありません。Oshikitには会員登録やログインの機能はなく、アプリを入れてすぐに使い始められます。</p>
+        </div>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>記録したデータはどこに保存されますか？</span></h3>
+          <p>お使いの端末の中にある、Oshikit用の保存領域に保存されます。開発者のサーバーに送信・保存する機能はなく、クラウド同期の機能もありません。</p>
+          <p>アプリを端末から削除すると、通常は保存されている記録も削除されます。開発者側で記録を復元することはできないため、大切な記録は次のバックアップ機能でファイルに保存しておくことをおすすめします。</p>
+        </div>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>バックアップはどうやって作りますか？</span></h3>
+          <p>ホーム画面右上の三本線から「設定」を開き、「バックアップ・復元」で「バックアップを保存する」を押してください。共有画面が開くので、保存先をご自身で選んで保存します。</p>
+          <p>バックアップファイルは暗号化されていません。会話やメモ、金額、推しの画像などが含まれるため、ご本人だけがアクセスできる場所に保管してください。</p>
+        </div>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>バックアップから復元するには？</span></h3>
+          <p>同じ「バックアップ・復元」の画面で「バックアップファイルを選ぶ」を押し、保存しておいたファイルを選んでください。内容を確認する画面が表示されたあと、復元できます。</p>
+          <p><strong>復元すると、今のデータはファイルの内容に置き換わります（今のデータに追加されるのではありません）。</strong>復元の直前のデータは「復元前のデータ」として1回分だけ端末内に残り、ファイルに保存することができます。</p>
+        </div>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>バックアップに含まれない項目はありますか？</span></h3>
+          <p>はい。次の項目は、バックアップファイルに含まれません。</p>
+          <ul>
+            <li>月間予算</li>
+            <li>同行者のメモ</li>
+            <li>同行者の詳細項目（住所・電話番号など）</li>
+            <li>最後にバックアップファイルを作成した日時</li>
+          </ul>
+          <p>同行者は、IDと名前だけがバックアップに含まれます。機種変更などで別の端末に移す場合、これらの項目は新しい端末で入力し直してください。</p>
+        </div>
+
+        <div class="faq">
+          <h3><span class="q">Q</span><span>機種変更のとき、データを引き継げますか？</span></h3>
+          <p>古い端末でバックアップファイルを保存し、新しい端末のOshikitでそのファイルから復元してください。ファイルは、新しい端末から選べる場所（クラウドストレージなど）に、ご自身で移してください。</p>
+          <p>上記の「バックアップに含まれない項目」は引き継がれません。</p>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="privacy-title">
+        <h2 id="privacy-title">プライバシーポリシー</h2>
+        <p>Oshikitでの情報の取扱いについては、プライバシーポリシーをご覧ください。</p>
+        <p><a href="https://oreisdesu.github.io/oshikit/privacy/">Oshikit（推しキット）プライバシーポリシー</a></p>
+      </section>
+    </main>
+  </body>
+</html>
